@@ -8,7 +8,7 @@
 
 <p align="center">
   <a href="https://www.linkedin.com/in/shivam-singh-67b651260/">
-    <img src="https://img.shields.io/badge/LINKEDIN-Profile-blue?style=for-the-badge&logo=linkedin">
+
   </a>
   <a href="https://leetcode.com/u/Shivamsingh07/">
     <img src="https://img.shields.io/badge/LEETCODE-Profile-orange?style=for-the-badge&logo=leetcode">
